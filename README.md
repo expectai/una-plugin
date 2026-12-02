@@ -4,6 +4,8 @@ Una gives a UK business its Business Passport. This repository is a Claude plugi
 
 > **Preview.** This version connects to Una's test environment, not live Una. Accounts and data there are for testing.
 
+You need a Una account. Nothing works until you sign in or sign up on Una's own page.
+
 ## Install
 
 **Easiest:** paste this into Claude, ChatGPT or another AI app that can add an MCP connector:

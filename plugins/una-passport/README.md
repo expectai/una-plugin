@@ -9,7 +9,7 @@ Connects Claude to Una so you can check your company's Business Passport and act
 
 ## What Claude can do
 
-- Look up any UK company's public registration, without signing in.
+- Look up any UK company's public registration.
 - Show your company's Passport: what Una knows, what is missing, and the evidence.
 - Propose an answer to a missing question and save it after you confirm.
 - Show savings ideas, grants and contracts that fit your business.
@@ -18,4 +18,4 @@ Claude sees only companies your Una account can access. Changes need your confir
 
 ## Sign-in
 
-Press **Connect** when Claude asks, then sign in or sign up on the Una page. Never type a password or code into the chat.
+You need a Una account for everything here. Press **Connect** when Claude asks, then sign in or sign up on the Una page. Never type a password or code into the chat.
