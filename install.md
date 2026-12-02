@@ -9,6 +9,8 @@ Una gives a UK business its Business Passport: the facts, savings, grants and co
 
 MCP URL: `https://azure-qa-api.expectai.com/mcp`
 
+This is a preview. It connects to Una's test environment, not live Una. Tell the user so once, when the connection works.
+
 The server signs clients up by itself. Do not ask for a client ID or client secret. Never ask the user for a password or a verification code in chat: they type those on Una's own sign-in page.
 
 ## Step 1: check for an existing connection
@@ -25,12 +27,12 @@ Choose the route that matches where you are running.
 
 Ask them to press **Add**, then **Connect**, sign in or sign up on the Una page, and press **Allow access**. If the link opens without the form, they sign in to Claude and open it again. Then they switch the connector on in the chat and say "done". If workspace policy stops them adding it, an owner must add it.
 
-**Claude with plugins (Customize > Plugins).** The user chooses **Add**, then **Add marketplace**, enters `YOUR-GITHUB-ORG/una-plugin`, installs **Una Business Passport**, and presses **Connect** on its Connectors tab.
+**Claude with plugins (Customize > Plugins).** The user chooses **Add**, then **Add marketplace**, enters `expectai/una-plugin`, installs **Una Business Passport**, and presses **Connect** on its Connectors tab.
 
 **Claude Code on the user's computer.** Run:
 
 ```bash
-claude plugin marketplace add YOUR-GITHUB-ORG/una-plugin
+claude plugin marketplace add expectai/una-plugin
 ```
 
 ```bash

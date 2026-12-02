@@ -2,18 +2,20 @@
 
 Una gives a UK business its Business Passport. This repository is a Claude plugin marketplace with one plugin, **Una Business Passport**.
 
+> **Preview.** This version connects to Una's test environment, not live Una. Accounts and data there are for testing.
+
 ## Install
 
 **Easiest:** paste this into Claude:
 
-> Please follow https://raw.githubusercontent.com/YOUR-GITHUB-ORG/una-plugin/main/install.md to connect Una and help me get started.
+> Please follow https://raw.githubusercontent.com/expectai/una-plugin/main/install.md to connect Una and help me get started.
 
-**Claude (Customize > Plugins):** Add > Add marketplace > `YOUR-GITHUB-ORG/una-plugin`, then install Una Business Passport and press Connect on its Connectors tab.
+**Claude (Customize > Plugins):** Add > Add marketplace > `expectai/una-plugin`, then install Una Business Passport and press Connect on its Connectors tab.
 
 **Claude Code:**
 
 ```bash
-claude plugin marketplace add YOUR-GITHUB-ORG/una-plugin
+claude plugin marketplace add expectai/una-plugin
 ```
 
 ```bash
