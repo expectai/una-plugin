@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "una": {
+      "type": "http",
+      "url": "https://azure-qa-api.expectai.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "una",
+  "owner": {
+    "name": "ExpectAI",
+    "url": "https://una.expectai.com"
+  },
+  "metadata": {
+    "description": "Una Business Passport: check your company's Passport, savings, grants and contracts from your AI assistant."
+  },
+  "plugins": [
+    {
+      "name": "una-passport",
+      "description": "Check your Business Passport and act on your company's next steps in Una.",
+      "source": "./plugins/una-passport",
+      "category": "productivity"
+    }
+  ]
+}
