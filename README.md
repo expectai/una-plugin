@@ -6,7 +6,7 @@ Una gives a UK business its Business Passport. This repository is a Claude plugi
 
 ## Install
 
-**Easiest:** paste this into Claude:
+**Easiest:** paste this into Claude, ChatGPT or another AI app that can add an MCP connector:
 
 > Please follow https://raw.githubusercontent.com/expectai/una-plugin/main/install.md to connect Una and help me get started.
 
