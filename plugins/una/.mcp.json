@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "una": {
+      "type": "http",
+      "url": "https://una-api.expectai.com/mcp"
+    }
+  }
+}
