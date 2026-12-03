@@ -1,8 +1,19 @@
 # Una plugin for Claude
 
-Una gives a UK business its Business Passport. This repository is a Claude plugin marketplace with one plugin, **Una Business Passport**.
+Una gives a UK business its Business Passport. This repository is a Claude plugin marketplace with two plugins:
 
-> **Preview.** This version connects to Una's test environment, not live Una. Accounts and data there are for testing.
+| Plugin | Connects to | Use it for |
+| --- | --- | --- |
+| `una` | Live Una | Your real account and your real company |
+| `una-passport` | Una's test environment | Trying things out. Accounts and data there are for testing |
+
+**Live Una:** paste this into Claude, ChatGPT or another AI app that can add an MCP connector:
+
+```
+Please follow https://raw.githubusercontent.com/expectai/una-plugin/main/install-production.md to connect Una and help me get started.
+```
+
+The rest of this page describes the preview on the test environment.
 
 You need a Una account. Nothing works until you sign in or sign up on Una's own page.
 

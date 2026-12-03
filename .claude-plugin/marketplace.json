@@ -9,8 +9,14 @@
   },
   "plugins": [
     {
+      "name": "una",
+      "description": "Live Una. Check your Business Passport and act on your company's next steps.",
+      "source": "./plugins/una",
+      "category": "productivity"
+    },
+    {
       "name": "una-passport",
-      "description": "Check your Business Passport and act on your company's next steps in Una.",
+      "description": "Preview on Una's test environment. Check your Business Passport and act on your company's next steps in Una.",
       "source": "./plugins/una-passport",
       "category": "productivity"
     }

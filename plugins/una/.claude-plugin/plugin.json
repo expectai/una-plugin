@@ -1,0 +1,11 @@
+{
+  "name": "una",
+  "version": "1.0.0",
+  "description": "Check your Business Passport and act on your company's next steps in Una. Connects to live Una.",
+  "author": {
+    "name": "ExpectAI",
+    "url": "https://una.expectai.com"
+  },
+  "homepage": "https://una.expectai.com",
+  "privacyPolicyUrl": "https://expectai.com/privacy-policy"
+}
